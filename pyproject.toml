@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scalability-engine"
+version = "0.0.1"
+description = "Simple Python engine demonstrating scalability, reliability, and maintainability patterns"
+authors = [{name = "Allan"}]
+dependencies = ["pytest", "uvicorn", "fastapi"]
